@@ -2,6 +2,10 @@
 
 ***
 
+## [Themes](https://github.com/kostchei/Footfall_Players/wiki/Themes)
+
+***
+
 ## [Cultures, States and Religions](https://github.com/kostchei/Footfall_Players/wiki/Cultures,-States-and-Religions)
 
 ***
