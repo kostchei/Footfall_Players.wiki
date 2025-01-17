@@ -4,7 +4,7 @@
 - [Aquilonia](#Aquilonia)
 - [Tengri](#Tengri)
 - [Kurzil](#Kurzil)
-- [FAQs](#faqs)
+- [Carramoor](#Carramoor)
 - [Troubleshooting](#troubleshooting)
 
 ---
@@ -40,3 +40,14 @@ The Kurzil have long been a nomadic people, but three limestone fortresses now s
 Legends speak of ogres who once ruled this land, their slaver outposts still peering from the hilly borderlands. The sparse arenas are grim reminders of a brutal past. Grazing herds sustain the Kurzil people, though full control of the land remains elusive.
 
 The Kurzil revere chaos and strength, distrusting male spellcasters as destroyers. These outcasts, often hermits, linger on the fringes of society as Anagokok.
+
+
+## Carramoor
+Carramoor’s windswept wetlands and mist-shrouded hills are a land of legends and whispered horrors. Once dominated by undead kingdoms, the region now bears the scars of countless battles. The weathered stone roads that once led to Moil, the fallen city of the Dweomer-Tyrant, are a somber reminder of an empire of ghouls and lost spirits that once dominated the people.
+
+Carramoor is a land of clans, fiercely independent and often at odds. The wose, sturdy hunter-gatherers, roam the deep forests, their tattoos and ogham carvings telling stories of the wild. Among them live the druig, small, twisted humans who dwell in caves and rival the quaggoth for territory.
+
+Druids and life priestesses hold sway here, their power revered and held in some suspicion. Sorcery, other cult or arcane power, is met with distrust. Druig spellcasters are rare and often marked by physical or mental differences, living as cherished seers or savants.
+
+Carramoor is untamed and unruled, with no king or central authority. Its strength lies in its people, fierce and resourceful, who cling to their independence even as they are haunted by the ghosts of their land's dark history.
+
