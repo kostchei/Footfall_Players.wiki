@@ -26,15 +26,15 @@ Governed by a king and his royal court, Aquilonia is a land of laws and liberty.
 
 ### Knightly Orders
 
-Knights Panther (Cavalier)
-The Order of the Blazing Sun (Light Domain)
-Grail Knights (Oath of Ancients)
-Order of the Fiery Heart (Life Domain)
-Knights Pegasus (Oath of Glory)
-Knights Griffon (Battlemaster)
-Order of the Broken Blade (Oath of Vengeance)
-Grand Order of Aquilonia (Champion)
-Order of the Valorous Heart (Oath of Devotion)
+* Knights Panther (Cavalier)
+* The Order of the Blazing Sun (Light Domain)
+* Grail Knights (Oath of Ancients)
+* Order of the Fiery Heart (Life Domain)
+* Knights Pegasus (Oath of Glory)
+* Knights Griffon (Battlemaster)
+* Order of the Broken Blade (Oath of Vengeance)
+* Grand Order of Aquilonia (Champion)
+* Order of the Valorous Heart (Oath of Devotion)
 
 
 
