@@ -6,7 +6,7 @@
 
 ***
 
-## Character Generation
+## [Character Generation](https://github.com/kostchei/Footfall_Players/wiki/Character-Generation)
 ### Class
 ### Background
 ### Species
