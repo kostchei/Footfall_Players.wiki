@@ -59,7 +59,7 @@ You may choose from the following classes and subclasses:
   - Herald or Messenger  
 
 > **Note**  
-> A wider range of non-spellcasting classes have been provided. Non-spellcasting classes can swap one (1) class ability of the same level, for example, the 
+> A wider range of non-spellcasting classes have been provided. Non-spellcasting classes can swap one (1) class ability of the same level, for example, the College of Dance feature Level 3: Dazzling Footwork might be swapped out for a 3rd level Fighter or Rogue Class Feature.
 
 ---
 
