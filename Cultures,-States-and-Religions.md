@@ -25,7 +25,17 @@ Dwarves and orcs are rare. One might encounter an impeccably groomed orc advisor
 Governed by a king and his royal court, Aquilonia is a land of laws and liberty. While Life and Light are official domains, the land is governed with tolerance. Thirteen provinces form the backbone of this land, their lords bound by oaths of fealty to provide soldiers, coin, or other tributes. Literacy is widespread, and knowledge flourishes alongside knighthood in this kingdom of honor and splendor.
 
 ### Knightly Orders
-Details or lore about the knightly orders in Aquilonia...
+
+The Knights Panther (Cavalier)
+The Order of the Blazing Sun (Light Domain)
+Grail Knights (Oath of Ancients)
+Order of the Fiery Heart (Life Domain)
+Knights Pegasus (Oath of Glory)
+Order of the Broken Blade (Oath of Vengeance)
+Grand Order of Aquilonia (Champion)
+
+
+
 
 ### Faith
 Details about religious practices, holy sites, official domains, etc...
