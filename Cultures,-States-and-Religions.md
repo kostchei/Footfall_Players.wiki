@@ -26,17 +26,23 @@ Governed by a king and his royal court, Aquilonia is a land of laws and liberty.
 
 ### Knightly Orders
 
-> Although knightly orders exist, they are not a political force, rather mentors and comrades. The orders tend not have fixed leaders, rather members of like-minded individuals wearing colours and striving to adhere to a set of precepts. Fealty to the Aquilonian crown is the duty; these are associations or faith.
+<div style="margin-left: 20px;">
+<p>
+Although knightly orders exist, they are not a political force, rather mentors and comrades. The orders tend not to have fixed leaders, rather members of like-minded individuals wearing colours and striving to adhere to a set of precepts. Fealty to the Aquilonian crown is the duty; these are associations or faith.
+</p>
 
-> - Knights Panther (Cavalier)
-> - The Order of the Blazing Sun (Light Domain)
-> - Grail Knights (Oath of Ancients)
-> - Knights of the Hart (Life Domain)
-> - Knights Pegasus (Oath of Glory)
-> - Knights Griffon (Battlemaster)
-> - Order of the Broken Blade (Oath of Vengeance)
-> - Grand Order of Aquilonia (Champion)
-> - Order of the Fiery Heart (Oath of Devotion)
+<ul>
+  <li>Knights Panther (Cavalier)</li>
+  <li>The Order of the Blazing Sun (Light Domain)</li>
+  <li>Grail Knights (Oath of Ancients)</li>
+  <li>Knights of the Hart (Life Domain)</li>
+  <li>Knights Pegasus (Oath of Glory)</li>
+  <li>Knights Griffon (Battlemaster)</li>
+  <li>Order of the Broken Blade (Oath of Vengeance)</li>
+  <li>Grand Order of Aquilonia (Champion)</li>
+  <li>Order of the Fiery Heart (Oath of Devotion)</li>
+</ul>
+</div>
 
 
 
