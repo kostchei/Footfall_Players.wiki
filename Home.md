@@ -1,8 +1,8 @@
-**# Welcome to the Footfall_Players wiki!**
+#** Welcome to the Footfall_Players wiki!**
 
 ***
 
-## Cultures, States and Religions
+## [Cultures, States and Religions](https://github.com/kostchei/Footfall_Players/wiki/Cultures,-States-and-Religions)
 
 ***
 
