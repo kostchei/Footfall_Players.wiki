@@ -57,7 +57,6 @@ of precepts. Fealty to the Aquilonian crown is the duty; these are associations 
 ### Faith
 <table>
 <tr>
-<td style="padding-left: 20px;">
 <p>
 The faith of the Crown is Pholtus and Beory balanced. Life and Light are officially supported domains but legally there is liberty of thought and faith. Literacy is widespread. War Domain is mostly found in hunting lodges and Trickery domain appears among entertainers, but actual clerics are hidden, there is no priesthood of these less favored domains. Many members of the old faith still follow druidic traditions and there is a strong relationship with the fey. Hence there are Moon and Land Druids, ArchFay Warlocks, Draconic Sorcerers and Fey Wanderer Rangers. All sorts of paladins exist. 
 </p>
