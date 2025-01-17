@@ -11,7 +11,7 @@ Welcome to the Character Generation guide! This page covers how to create a new 
 ## 2. Choose Your Class
 
 ### 2.1 Non-Spellcasting Classes
-If you prefer martial or skill-focused characters without spellcasting, you may choose from the following classes and subclasses:
+You may choose from the following classes and subclasses:
 
 - **Barbarian**
   - Berserker  
@@ -59,22 +59,19 @@ If you prefer martial or skill-focused characters without spellcasting, you may 
   - Herald or Messenger  
 
 > **Note**  
-> A wider range of non-spellcasting classes have been provided
+> A wider range of non-spellcasting classes have been provided. Non-spellcasting classes can swap one (1) class ability of the same level, for example, the 
 
 ---
 
 ### 2.2 Spellcasting Classes
 Any class with prominent magic abilities falls in this category:
 
-- **All remaining 2024 Player’s Handbook classes** (e.g., Wizard, Sorcerer, Warlock, Bard, Druid, Cleric, Monk with Ki-based spells, Paladin, Ranger, etc.)
+- **All remaining 2024 Player’s Handbook classes** (e.g., Wizard, Sorcerer, Warlock, Bard, Druid, Cleric, Monk with Ki-based spells, Paladin, Ranger, Wild Heart Barbarian, Eldritch Knight, Arcane Trickster etc)
+- **Legacy Classes** (e.g., Wizard-Necromancy specialisation). From older supplement options, you may include “legacy” classes.
 
 > **Pitfall**  
-> Some classes traditionally have partial casting (like certain Monks, Paladins, or Rangers). Make sure you understand exactly how much spellcasting is allowed or if you’re using an alternative no-spell variant.
+> Some classes traditionally have partial casting (like certain Monks, Paladins, or Rangers). Some subclasses are no-longer in Players Handbook
 
----
-
-### 2.3 Legacy Classes
-If your campaign or DM allows older editions or supplement options, you may include “legacy” classes. Work with your GM to see if or how these older classes mesh with your chosen version of the rules.
 
 ---
 
