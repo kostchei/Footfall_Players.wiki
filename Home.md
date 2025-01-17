@@ -1,0 +1,22 @@
+**# Welcome to the Footfall_Players wiki!**
+
+***
+
+## Cultures, States and Religions
+
+***
+
+## Character Generation
+### Class
+### Background
+### Species
+### Ability Scores
+### Alignment
+### Connection
+
+
+***
+
+## Atlas
+
+
