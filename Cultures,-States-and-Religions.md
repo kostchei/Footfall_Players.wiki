@@ -26,7 +26,7 @@ Governed by a king and his royal court, Aquilonia is a land of laws and liberty.
 
 ### Knightly Orders
 
-Although knightly orders exist, they are not a political force, rather mentors and comrades. The orders do not have fixed leaders, rather members of like minded individuals wearing colours and striving to adhere to set of precepts.
+Although knightly orders exist, they are not a political force, rather mentors and comrades. The orders tend not have fixed leaders, rather members of like minded individuals wearing colours and striving to adhere to set of precepts. Fealty to the Aquilonian crown is the duty, these are associations or faith.
 
 * Knights Panther (Cavalier)
 * The Order of the Blazing Sun (Light Domain)
