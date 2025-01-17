@@ -87,15 +87,15 @@ These are flavor-focused backgrounds without inherent magical training:
 - **Farmer**  
 - **Guard**  
 - **Hermit**  
-- **Custom (PHB24 excluding Magic)**  
+- **Custom (PHB24 excluding Magic Initiate origin feat)**  
 
 ### 3.2 Spellcasting Backgrounds
-These backgrounds include some magical exposure or potential:
+These backgrounds include spellcasting:
 
 - **Acolyte**  
 - **Guide**  
 - **Sage**  
-- **Custom (PHB24 with Magic Initiate)**  
+- **Custom (PHB24 with Magic Initiate origin feat)**  
 
 ### 3.3 Legacy Backgrounds
 Use these options if your table allows background features from older supplements. For instance:
