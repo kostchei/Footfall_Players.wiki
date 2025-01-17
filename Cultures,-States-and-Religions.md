@@ -1,6 +1,6 @@
 
 
-## Index (Table of Contents)
+## Table of Contents
 - [Aquilonia](#Aquilonia)
 - [Tengri](#Tengri)
 - [Usage](#usage)
