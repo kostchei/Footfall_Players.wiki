@@ -2,6 +2,8 @@
 
 ## Table of Contents
 - [Aquilonia](#Aquilonia)
+  - [Knightly Orders](#knightly-orders)
+  - [Faith](#faith)
 - [Tengri](#Tengri)
 - [Kurzil](#Kurzil)
 - [Carramoor](#Carramoor)
@@ -21,6 +23,12 @@ Holy warded sites dot the land, trebuchets guard its borders, and bands of quest
 Dwarves and orcs are rare. One might encounter an impeccably groomed orc advisor or a jovial dwarf innkeeper with a waxed mustache and a talent for storytelling. Festivals celebrating fey magic and celestial harmony illuminate the Aquilonian calendar, while some keep to the old ways and Druidic rites. 
 
 Governed by a king and his royal court, Aquilonia is a land of laws and liberty. While Life and Light are official domains, the land is governed with tolerance. Thirteen provinces form the backbone of this land, their lords bound by oaths of fealty to provide soldiers, coin, or other tributes. Literacy is widespread, and knowledge flourishes alongside knighthood in this kingdom of honor and splendor.
+
+### Knightly Orders
+Details or lore about the knightly orders in Aquilonia...
+
+### Faith
+Details about religious practices, holy sites, official domains, etc...
 
 
 
