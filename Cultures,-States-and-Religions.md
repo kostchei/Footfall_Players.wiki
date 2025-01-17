@@ -4,13 +4,15 @@
 - [Aquilonia](#Aquilonia)
   - [Knightly Orders](#knightly-orders)
   - [Faith](#faith)
-- [Tengri](#Tengri)
-- [Kurzil](#Kurzil)
 - [Carramoor](#Carramoor)
-- [Q’haran](#Q’haran)
+- [Skeldir](#Skeldir)
 - [Nihon & Lusitania](#nihon--lusitania)
 - [Cathay](#Cathay)
-- [Skeldir](#Skeldir)
+- [Tengri](#Tengri)
+- [Kurzil](#Kurzil)
+- [Q’haran](#Q’haran)
+
+
 ---
 
 
@@ -67,6 +69,42 @@ The faith of the Crown is Pholtus and Beory balanced. Life and Light are officia
 
 
 
+## Carramoor
+Carramoor’s windswept wetlands and mist-shrouded hills are a land of legends and whispered horrors. Once dominated by undead kingdoms, the region now bears the scars of countless battles. The weathered stone roads that once led to Moil, the fallen city of the Dweomer-Tyrant, are a somber reminder of an empire of ghouls and lost spirits that once dominated the people.
+
+Carramoor is a land of clans, fiercely independent and often at odds. The wose, sturdy hunter-gatherers, roam the deep forests, their tattoos and ogham carvings telling stories of the wild. Among them live the druig, small, twisted humans who dwell in caves and rival the quaggoth for territory.
+
+Druids and life priestesses hold sway here, their power revered and held in some suspicion. Sorcery, other cult or arcane power, is met with distrust. Druig spellcasters are rare and often marked by physical or mental differences, living as cherished seers or savants.
+
+Carramoor is untamed and unruled, with no king or central authority. Its strength lies in its people, fierce and resourceful, who cling to their independence even as they are haunted by the ghosts of their land's dark history.
+
+## Skeldir
+The northern realm of Skeldir is a land of fjords, icy rivers, and towering cliffs. Here, the elements rule, and survival is a test of endurance and adaptability. The people of Skeldir are hardy and self-reliant, their lives shaped by the constant threat of the undead that emerge from the frozen north.
+
+Each winter, as the sun wanes and the sea freezes, ancient vampires and their undead legions raid the coasts. These creatures, cunning and implacable, use longships as coffins, striking terror into the hearts of even the bravest warriors. Churches and religions have been razed time and again, plunging the land into cycles of illiteracy and superstition.
+
+Despite these hardships, Skeldir endures. Trolls and giant-kin walk among the human clans, their strength a bulwark against the encroaching darkness. The people revere Uppsalla, the only operational place of worship, where the roots of Yggdrasil pierce the earth. Here, blood sacrifices and rites of strength are performed by Worldtree Barbarians and Ranger Hunters.
+
+There is no central government in Skeldir—only scattered clans, each fighting for survival in a land where the only constant is the struggle against death itself.
+
+## Cathay
+Cathay is a land of primal beauty, where towering volcanoes and ancient jungles teem with life both wondrous and monstrous. Dinosaurs roam the dense foliage, tamed by the lizardfolk who call this place home. The Swarm-wall, a dense barrier of thorny plants, marks the boundary between cultivated land and the untamed wilds.
+
+The coastlines of Cathay are the gateway to the world, dotted with patrolled cities and bustling ports. Kar-Tur, the largest of these, thrives as a hub of trade and culture. Beyond the coast lies the heart of the jungle, a patchwork of farms, reserves, and unexplored wilderness.
+
+Cathay’s governance is as layered as its terrain. The emperor’s edicts flow from the three towers of wizardry, which train evokers, diviners, and abjurers. Scholars vastly outnumber wizards, serving as bureaucrats in a system that stifles innovation. Rumors persist of a fourth tower hidden by powerful illusions, its purpose and teachings a forbidden mystery.
+
+The legacy of the Mogu—ancient magical demons—is ever-present. Their artifacts and dungeons lure adventurers and scholars alike, while imperial decrees outlaw most forms of magic beyond the official schools. Despite these restrictions, the people of Cathay endure, their resilience as steadfast as the stone colossi that dot the landscape.
+
+## Nihon & Lusitania
+The naval empires of Nihon and Lusitania are separated by sea but united in their relentless rivalry. Both are lands of cliffs and coasts, where the sound of waves mingles with the roar of cannon fire and the crack of sails.
+
+Nihon is a realm of honor and decree, where oaths bind its people to duty. Its shores are splintered into 45 provinces, each governed by a warlord who pledges allegiance to the emperor. Naval power is the backbone of its defense, with sea towers and catapults guarding its coasts. The forests of Nihon, once vast, have given way to farmland, though efforts to replant them reflect the culture’s reverence for nature and artistry.
+
+Lusitania, by contrast, is a land of centralization, with six provinces under the direct control of a king and his court. Black powder weapons dominate its defenses, from ship-mounted cannons to pistols wielded by privateers. The trade winds carry Lusitania’s influence far and wide, its ships flying marques of trade and piracy alike.
+
+The two nations have been at war for generations, their conflict born of competition and cultural divergence. While Nihon restricts weapons and imposes heavy taxes, driving warriors and spellcasters into exile, Lusitania encourages innovation and mercenary enterprise. Both lands are steeped in history and ambition, their shores bristling with the tension of a thousand battles yet to come.
+
 
 ## Tengri
 To cross the great steppe of Tengri is to traverse a sea of golden grass, where the wind whispers through light forests and craggy mountains loom on the horizon. Here, the Horse Lords rule, their nomadic lifestyle a legacy of rebellion against devilish oppression. They are swift as the wind, their defenses built on the speed of their riders and the shelter of mountain caves.
@@ -88,14 +126,6 @@ Legends speak of ogres who once ruled this land, their slaver outposts still pee
 The Kurzil revere chaos and strength, distrusting male spellcasters as destroyers. These outcasts, often hermits, linger on the fringes of society as Anagokok.
 
 
-## Carramoor
-Carramoor’s windswept wetlands and mist-shrouded hills are a land of legends and whispered horrors. Once dominated by undead kingdoms, the region now bears the scars of countless battles. The weathered stone roads that once led to Moil, the fallen city of the Dweomer-Tyrant, are a somber reminder of an empire of ghouls and lost spirits that once dominated the people.
-
-Carramoor is a land of clans, fiercely independent and often at odds. The wose, sturdy hunter-gatherers, roam the deep forests, their tattoos and ogham carvings telling stories of the wild. Among them live the druig, small, twisted humans who dwell in caves and rival the quaggoth for territory.
-
-Druids and life priestesses hold sway here, their power revered and held in some suspicion. Sorcery, other cult or arcane power, is met with distrust. Druig spellcasters are rare and often marked by physical or mental differences, living as cherished seers or savants.
-
-Carramoor is untamed and unruled, with no king or central authority. Its strength lies in its people, fierce and resourceful, who cling to their independence even as they are haunted by the ghosts of their land's dark history.
 
 
 ## Q’haran
@@ -107,32 +137,11 @@ Q’haran’s defenders are few but tenacious. Narrow rift valleys hide fortific
 
 A few cities cling to life at the edges of the desert. Among these, three remain prominent, their satraps dreaming of empire but holding little sway beyond their walls. Within their halls, scholars and mathematicians cling to fading traditions of knowledge, rumored to be corrupt by the lingering touch of their aberrant predecessors. In the open sands, however, the tribes remain untamed, viewing these cities as nothing more than cursed, wicked places.
 
-## Nihon & Lusitania
-The Twin Kingdoms of Nihon and Lusitania are separated by sea but united in their relentless rivalry. Both are lands of cliffs and coasts, where the sound of waves mingles with the roar of cannon fire and the crack of sails.
-
-Nihon is a realm of honor and decree, where oaths bind its people to duty. Its islands are splintered into 45 provinces, each governed by a warlord who pledges allegiance to the emperor. Naval power is the backbone of its defense, with sea towers and catapults guarding its coasts. The forests of Nihon, once vast, have given way to farmland, though efforts to replant them reflect the culture’s reverence for nature and artistry.
-
-Lusitania, by contrast, is a land of centralization, with six provinces under the direct control of a king and his court. Black powder weapons dominate its defenses, from ship-mounted cannons to pistols wielded by privateers. The trade winds carry Lusitania’s influence far and wide, its ships flying marques of trade and piracy alike.
-
-The two nations have been at war for generations, their conflict born of competition and cultural divergence. While Nihon restricts weapons and imposes heavy taxes, driving warriors and spellcasters into exile, Lusitania encourages innovation and mercenary enterprise. Both lands are steeped in history and ambition, their shores bristling with the tension of a thousand battles yet to come.
 
 
-## Cathay
-Cathay is a land of primal beauty, where towering volcanoes and ancient jungles teem with life both wondrous and monstrous. Dinosaurs roam the dense foliage, tamed by the lizardfolk who call this place home. The Swarm-wall, a dense barrier of thorny plants, marks the boundary between cultivated land and the untamed wilds.
 
-The coastlines of Cathay are the gateway to the world, dotted with patrolled cities and bustling ports. Kar-Tur, the largest of these, thrives as a hub of trade and culture. Beyond the coast lies the heart of the jungle, a patchwork of farms, reserves, and unexplored wilderness.
 
-Cathay’s governance is as layered as its terrain. The emperor’s edicts flow from the three towers of wizardry, which train evokers, diviners, and abjurers. Scholars vastly outnumber wizards, serving as bureaucrats in a system that stifles innovation. Rumors persist of a fourth tower hidden by powerful illusions, its purpose and teachings a forbidden mystery.
 
-The legacy of the Mogu—ancient magical demons—is ever-present. Their artifacts and dungeons lure adventurers and scholars alike, while imperial decrees outlaw most forms of magic beyond the official schools. Despite these restrictions, the people of Cathay endure, their resilience as steadfast as the stone colossi that dot the landscape.
 
-## Skeldir
-The northern realm of Skeldir is a land of fjords, icy rivers, and towering cliffs. Here, the elements rule, and survival is a test of endurance and adaptability. The people of Skeldir are hardy and self-reliant, their lives shaped by the constant threat of the undead that emerge from the frozen north.
-
-Each winter, as the sun wanes and the sea freezes, ancient vampires and their undead legions raid the coasts. These creatures, cunning and implacable, use longships as coffins, striking terror into the hearts of even the bravest warriors. Churches and religions have been razed time and again, plunging the land into cycles of illiteracy and superstition.
-
-Despite these hardships, Skeldir endures. Trolls and giant-kin walk among the human clans, their strength a bulwark against the encroaching darkness. The people revere Uppsalla, the only operational place of worship, where the roots of Yggdrasil pierce the earth. Here, blood sacrifices and rites of strength are performed by Worldtree Barbarians and Ranger Hunters.
-
-There is no central government in Skeldir—only scattered clans, each fighting for survival in a land where the only constant is the struggle against death itself.
 
 
