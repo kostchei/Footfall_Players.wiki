@@ -6,8 +6,7 @@
 - [Kurzil](#Kurzil)
 - [Carramoor](#Carramoor)
 - [Q’haran](#Q’haran)
-- [Nihon](#Nihon&Lusitania)
-- [Lusitania](#Nihon&Lusitania)
+- [Nihon & Lusitania](#nihon--lusitania)
 - [Cathay](#Cathay)
 - [Skeldir](#Skeldir)
 ---
@@ -64,7 +63,7 @@ Q’haran’s defenders are few but tenacious. Narrow rift valleys hide fortific
 
 A few cities cling to life at the edges of the desert. Among these, three remain prominent, their satraps dreaming of empire but holding little sway beyond their walls. Within their halls, scholars and mathematicians cling to fading traditions of knowledge, rumored to be corrupt by the lingering touch of their aberrant predecessors. In the open sands, however, the tribes remain untamed, viewing these cities as nothing more than cursed, wicked places.
 
-## Nihon&Lusitania
+## Nihon & Lusitania
 The Twin Kingdoms of Nihon and Lusitania are separated by sea but united in their relentless rivalry. Both are lands of cliffs and coasts, where the sound of waves mingles with the roar of cannon fire and the crack of sails.
 
 Nihon is a realm of honor and decree, where oaths bind its people to duty. Its islands are splintered into 45 provinces, each governed by a warlord who pledges allegiance to the emperor. Naval power is the backbone of its defense, with sea towers and catapults guarding its coasts. The forests of Nihon, once vast, have given way to farmland, though efforts to replant them reflect the culture’s reverence for nature and artistry.
