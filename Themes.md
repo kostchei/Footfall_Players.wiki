@@ -6,3 +6,9 @@ The Winners are:
 >Aberations and Dragons did not come far behind
 
 >Elemental evil is dead-last
+
+
+***
+
+
+Add to this- Aquilonia with knights and fey is the most preferred land with the Nordic and Scottish lands runners up. There was also a vote for large cities and oriental adventure. So Kar-tur, Nihon are in play.
