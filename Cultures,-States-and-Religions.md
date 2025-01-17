@@ -2,7 +2,7 @@
 
 ## Index (Table of Contents)
 - [Aquilonia](#Aquilonia)
-- [Installation](#installation)
+- [Tengri](#Tengri)
 - [Usage](#usage)
 - [FAQs](#faqs)
 - [Troubleshooting](#troubleshooting)
@@ -12,11 +12,23 @@
 
 
 ## Aquilonia 
-The realm of Aquilonia is known for its knights who dwell among fey creatures, pegasi, and unicorns in a land of forests, mountains, and rivers, though it was previously ruled by elves. The ancient defenses relied on magic, particularly through wards, illusions, and magical nodes. Current defences consist of holy warded sites, units of questing knights, and trebuchets. The landscape features a vast, flat temperate delta region. Very large flat temperate delta. The people celebrate both fey magic and celestial influences throughout their culture. Dwarves and orcs are uncommon and adopt the manner of the locals. These races often assimilate into society, frequently serving nobles or establishing businesses.
-One might encounter a stout well groomed supercilious orc, or a bucolic dwarf with waxed moustache offering hospitality.
-The realm is governed by a king and his royal court. Life and Light are officially supported domains but legally there is liberty of thought and faith. Literacy is widespread. Many members of the old faith still follow druidic traditions and there is a strong relationship with the fey. Witchlight carnivals appear almost every full moon, traveling from the feywilde. 
-While true paladins are uncommon, the various Orders of Knights are held in high esteem. Bands of questing knights roam the mystical forests  and patrol the dangerous borderlands of Aquilonia. These bands of knights receive patronage from wealthy nobles, fey enchanters, and holy priests. Gold, love and faith motivating in their own ways.
-Landowners must swear oaths of fealty, pledging to provide either military service or financial support. Their tribute may be paid either through participation in battle or through material resources. The kingdom is divided into thirteen provinces.
+Nestled in a land of verdant forests, shimmering rivers, and majestic mountains, Aquilonia is a kingdom of fey enchantment and celestial grace. Once ruled by the elves, the realm now thrives under human dominion, though echoes of its magical past remain. Fey creatures—pegasi, unicorns, and wisps—grace its woodlands, while ancient wards and illusions linger in forgotten groves.
 
+Holy warded sites dot the land, trebuchets guard its borders, and bands of questing knights, clad in shining armor, patrol both forest paths and treacherous frontier lands. Their purpose? To uphold justice, preserve honor, and safeguard their patrons' wealth, love, or faith.
+
+Dwarves and orcs are rare. One might encounter an impeccably groomed orc advisor or a jovial dwarf innkeeper with a waxed mustache and a talent for storytelling. Festivals celebrating fey magic and celestial harmony illuminate the Aquilonian calendar, while some keep to the old ways and Druidic rites. 
+
+Governed by a king and his royal court, Aquilonia is a land of laws and liberty. While Life and Light are official domains, the land is governed with tolerance. Thirteen provinces form the backbone of this land, their lords bound by oaths of fealty to provide soldiers, coin, or other tributes. Literacy is widespread, and knowledge flourishes alongside knighthood in this kingdom of honor and splendor.
+
+
+
+## Tengri
+To cross the great steppe of Tengri is to traverse a sea of golden grass, where the wind whispers through light forests and craggy mountains loom on the horizon. Here, the Horse Lords rule, their nomadic lifestyle a legacy of rebellion against devilish oppression. They are swift as the wind, their defenses built on the speed of their riders and the shelter of mountain caves.
+
+The Tengri people disdain the arcane, associating magic with lies. Clerics and paladins are scorned as tools of deceitful powers. Only druids and Wild Heart barbarians earn respect, seen as fierce and unyielding like the land itself. Rangers, those who walk the thin line between the wild and the civilized, are tolerated but watched with wary eyes.
+
+There are no cities in Tengri, only yurts scattered across the plains and seasonal gathering spots marked by standing stones or still waters. The khans lead their people not through taxes or bureaucracy but by shared purpose and necessity. Honor flows not from bloodline but from deeds, and loyalty is pledged to action rather than fiat.
+
+Metallic dragons, said to once roam these lands, have vanished into myth. Yet their memory lingers in songs sung by firesides and in the dreams of riders who gallop beneath starry skies. Tengri is a land untamed, where freedom is both the greatest gift and the harshest master.
 
 
