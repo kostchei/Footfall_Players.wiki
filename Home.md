@@ -7,16 +7,10 @@
 ***
 
 ## [Character Generation](https://github.com/kostchei/Footfall_Players/wiki/Character-Generation)
-### Class
-### Background
-### Species
-### Ability Scores
-### Alignment
-### Connection
-
 
 ***
 
-## Atlas
+## [Atlas](https://github.com/kostchei/Footfall_Players/wiki/Atlas)
+
 
 
