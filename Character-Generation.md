@@ -4,7 +4,7 @@
 Welcome to the Character Generation guide! This page covers how to create a new character using a mix of **non-spellcasting** and **spellcasting** classes, a selection of **backgrounds**, and a variety of **species**. It also offers **ability score** generation methods (point buy plus rolling), **alignment** options, and recommendations for tying your character’s backstory into the group (**connections**).
 
 > **House Rule Note**  
-> Classes and species are categorized into non-spellcasting or spellcasting for clarity. Some “legacy” options from older supplements are also included. Always confirm with your GM or DM what options are allowed in your specific campaign.
+> Classes and species are categorized into non-spellcasting or spellcasting for clarity. Some “legacy” options from older supplements are also included. You can access these by expending a legacy.
 
 ---
 
