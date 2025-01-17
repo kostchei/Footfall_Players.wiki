@@ -58,8 +58,8 @@ If you prefer martial or skill-focused characters without spellcasting, you may 
   - Counsellor  
   - Herald or Messenger  
 
-> **Tip**  
-> Some of these subclasses (e.g., Scholar’s “School of Lore” or “School of Healing”) might traditionally have minor spell-like abilities in certain source material. For this setting, assume they focus on knowledge, healing herbs, or purely mundane techniques unless your GM offers specific rulings.
+> **Note**  
+> A wider range of non-spellcasting classes have been provided
 
 ---
 
