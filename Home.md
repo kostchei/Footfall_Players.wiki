@@ -12,5 +12,9 @@
 
 ## [Atlas](https://github.com/kostchei/Footfall_Players/wiki/Atlas)
 
+***
 
+## [HouseRules](https://github.com/kostchei/Footfall_Players/wiki/HouseRules)
+
+***
 
