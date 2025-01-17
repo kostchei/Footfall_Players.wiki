@@ -1,4 +1,4 @@
-#** Welcome to the Footfall_Players wiki!**
+** Welcome to the Footfall_Players wiki!**
 
 ***
 
