@@ -3,7 +3,7 @@
 ## Table of Contents
 - [Aquilonia](#Aquilonia)
 - [Tengri](#Tengri)
-- [Usage](#usage)
+- [Kurzil](#Kurzil)
 - [FAQs](#faqs)
 - [Troubleshooting](#troubleshooting)
 
@@ -32,3 +32,11 @@ There are no cities in Tengri, only yurts scattered across the plains and season
 Metallic dragons, said to once roam these lands, have vanished into myth. Yet their memory lingers in songs sung by firesides and in the dreams of riders who gallop beneath starry skies. Tengri is a land untamed, where freedom is both the greatest gift and the harshest master.
 
 
+## Kurzil
+The windswept plains and subarctic Taiga  of Kurzil are harsh and unyielding, a place where survival demands strength and cunning. Society is divided into four castes- priestesses, warriors, freemen and chattel. Female priests, often flanked by their cambion offspring, wield spiritual and political power with awe and fear.
+
+The Kurzil have long been a nomadic people, but three limestone fortresses now serve as the heart of their tribal confederations. Dug deep into the earth and hidden from the sky, these fortresses collect tribute from surrounding tribes. Iron is forged atop windswept crags, and chariots and compound bows are the pride of Kurzil engineering.
+
+Legends speak of ogres who once ruled this land, their slaver outposts still peering from the hilly borderlands. The sparse arenas are grim reminders of a brutal past. Grazing herds sustain the Kurzil people, though full control of the land remains elusive.
+
+The Kurzil revere chaos and strength, distrusting male spellcasters as destroyers. These outcasts, often hermits, linger on the fringes of society as Anagokok.
