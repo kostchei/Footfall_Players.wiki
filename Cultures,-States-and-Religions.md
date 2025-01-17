@@ -5,7 +5,7 @@
 - [Tengri](#Tengri)
 - [Kurzil](#Kurzil)
 - [Carramoor](#Carramoor)
-- [Troubleshooting](#troubleshooting)
+- [Q’haran](#Q’haran)
 
 ---
 
@@ -50,4 +50,14 @@ Carramoor is a land of clans, fiercely independent and often at odds. The wose, 
 Druids and life priestesses hold sway here, their power revered and held in some suspicion. Sorcery, other cult or arcane power, is met with distrust. Druig spellcasters are rare and often marked by physical or mental differences, living as cherished seers or savants.
 
 Carramoor is untamed and unruled, with no king or central authority. Its strength lies in its people, fierce and resourceful, who cling to their independence even as they are haunted by the ghosts of their land's dark history.
+
+
+## Q’haran
+The deserts of Q’haran stretch vast and unforgiving, a land of scorching sands, jagged mesas, and shadowed rift valleys. Ancient aberrations once ruled here, their client cities now crumbling into cursed ruins. Chief among these is the infamous ShadeSpire, an empty husk said to twist the minds of those who linger too long.
+
+The desert tribes live a nomadic existence, eking out survival in this barren land. Camels tread narrow trails between sparse water sources, their riders carrying news, trade, or the promise of raiding warfare. Oases become focal points for temporary fairs and gatherings, their waters lifelines in the arid expanse.
+
+Q’haran’s defenders are few but tenacious. Narrow rift valleys hide fortifications, while faith-based orders fight to banish the remnants of aberrations and undead. These orders levy a semblance of trade tax but otherwise leave governance to the scattered tribes.
+
+A few cities cling to life at the edges of the desert. Among these, three remain prominent, their satraps dreaming of empire but holding little sway beyond their walls. Within their halls, scholars and mathematicians cling to fading traditions of knowledge, rumored to be corrupt by the lingering touch of their aberrant predecessors. In the open sands, however, the tribes remain untamed, viewing these cities as nothing more than cursed, wicked places.
 
