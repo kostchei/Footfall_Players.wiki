@@ -115,7 +115,7 @@ There are no cities in Tengri, only yurts scattered across the plains and season
 
 Metallic dragons, said to once roam these lands, have vanished into myth. Yet their memory lingers in songs sung by firesides and in the dreams of riders who gallop beneath starry skies. Tengri is a land untamed, where freedom is both the greatest gift and the harshest master.
 
-In the mountains to the north Tauren or Minotaurs hold their remaining eeries. In the borders to the south the folk call themselves Dorwinion.
+In the mountains to the north Tauren or Minotaurs hold their remaining eyries. In the borders to the south the folk call themselves Dorwinion.
 
 
 ## Kurzil
