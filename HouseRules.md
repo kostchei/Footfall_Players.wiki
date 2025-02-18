@@ -1,7 +1,22 @@
-Here's the formatted text with Markdown:
 
-```markdown
-# Spellcasting Can Be Interrupted  
+## Table of Contents
+- [Spellcasting Can Be Interrupted](#spellcasting-can-be-interrupted)
+- [4d6 with Buy-Point Floor](#4d6-with-buy-point-floor)
+- [Hero Classes and Races](#hero-classes-and-races)
+- [Legacy](#legacy)
+- [Inheritance or Standing](#inheritance-or-standing)
+- [Henchmen, Follower, Servant, Pet, or Mount](#henchmen-follower-servant-pet-or-mount)
+- [Renown Option](#renown-option)
+- [Traits — Virtue, Vice, Passion Option](#traits--virtue-vice-passion-option)
+- [Setting and Seasonal Themes Option](#setting-and-seasonal-themes-option)
+- [Bastions](#bastions)
+- [Levelling](#levelling)
+- [Nature of Magic Option](#nature-of-magic-option)
+- [Possible for Multiple DMs Option](#possible-for-multiple-dms-option)
+
+---
+
+# 1. Spellcasting Can Be Interrupted
 Casting a spell with somatic components provokes attacks of opportunity.  
 - If a spellcaster is hit during casting, they must make a concentration check or lose the spell.  
 - This doesn’t expend the spell slot unless the spell is actually cast.  
@@ -9,28 +24,28 @@ Casting a spell with somatic components provokes attacks of opportunity.
 
 ---
 
-# 4d6 with Buy-Point Floor  
+# 2. 4d6 with Buy-Point Floor
 Instead of just using the buy-point method for ability scores, we could set a floor using 4d6 rolls. Here’s how it would work:  
 
 **Buy-Point Allocation:** get 27 points  
-| Score | Points |  
-|-------|--------|  
-| 3     | -2     |  
-| 6     | -1     |  
-| 8     | 0      |  
-| 9     | 1      |  
-| 10    | 2      |  
-| 11    | 3      |  
-| 12    | 4      |  
-| 13    | 5      |  
-| 14    | 7      |  
-| 15    | 9      |  
+| Score | Points |
+|-------|--------|
+| 3     | -2     |
+| 6     | -1     |
+| 8     | 0      |
+| 9     | 1      |
+| 10    | 2      |
+| 11    | 3      |
+| 12    | 4      |
+| 13    | 5      |
+| 14    | 7      |
+| 15    | 9      |
 
 **Roll 4d6:** You can choose to assign these rolls randomly to your stats or prioritize them based on the order you allocated your points.
 
 ---
 
-# Hero Classes and Races  
+# 3. Hero Classes and Races
 We have a wide array of classes and races to choose from, including some non-traditional options. Adding classes from *Lord of the Rings* and *Rokugan* to expand the non-spellcasting options.  
 
 **Classes:**  
@@ -52,7 +67,7 @@ We have a wide array of classes and races to choose from, including some non-tra
 
 ---
 
-# Legacy  
+# 4. Legacy
 Every character gets a legacy, often an item that grows with them. You can also choose an inheritance, standing, or a henchman.  
 
 **Items**  
@@ -78,13 +93,13 @@ These items require attunement, have quirks, and can have intelligence, ego, etc
 
 ---
 
-# Inheritance or Standing  
+# 5. Inheritance or Standing
 - Perhaps you are the one who will bring balance to the 4 elements, draw the sword from the stone, end the line of red dragons, renew the Great Empire, or are the “spare” prince to the throne of Furyondy.  
 - These things come with renown, expectations, resources, and complications.  
 
 ---
 
-# Henchmen, Follower, Servant, Pet, or Mount  
+# 6. Henchmen, Follower, Servant, Pet, or Mount
 You could use legacy to get one of these. At first level, they would be in the background.  
 
 **Progression:**  
@@ -93,11 +108,11 @@ You could use legacy to get one of these. At first level, they would be in the b
 - **3rd level:** Acolyte, sage, guide, hermit, minstrel (i.e., magic initiate, healer, musician)  
 - **4th level:** Expert, warrior, spellcaster (per Tasha’s), unusual mount (CR 2+ of lv/2, levels up at -3)  
 
-For those who cannot decide: roll a table (1–100).  
+For those who cannot decide: roll a table (1–100).
 
 ---
 
-# Renown Option  
+# 7. Renown Option
 Renown quantifies your character’s reputation in society or within an organization. It affects how others see you and can influence your abilities.  
 
 **Renown Progression:**  
@@ -109,7 +124,7 @@ Renown quantifies your character’s reputation in society or within an organiza
 
 ---
 
-# Traits - Virtue, Vice, Passion Option  
+# 8. Traits - Virtue, Vice, Passion Option
 Introduce *Pendragon*-style traits for your character.  
 
 **Divine Spellcasters:**  
@@ -121,7 +136,7 @@ Introduce *Pendragon*-style traits for your character.
 
 ---
 
-# Setting and Seasonal Themes Option  
+# 9. Setting and Seasonal Themes Option
 **Settings:**  
 | Theme              | Primary Antagonists                          |  
 |---------------------|---------------------------------------------|  
@@ -133,28 +148,27 @@ Introduce *Pendragon*-style traits for your character.
 | Undeath             | Vampires, ghouls, Vecna                     |  
 
 **Seasonal Themes:**  
-Each season could focus on a different antagonist (e.g., Cosmic Horror, Underdark).  
+Each season could focus on a different antagonist (e.g., Cosmic Horror, Underdark).
 
 ---
 
-# Bastions  
-From 5th level onwards, each game session grants you a bastion turn, allowing you to build or enhance a stronghold or base of operations.  
+# 10. Bastions
+From 5th level onwards, each game session grants you a bastion turn, allowing you to build or enhance a stronghold or base of operations.
 
 ---
 
-# Levelling  
+# 11. Levelling
 - Expedited levelling: Gain a level per session attended, up to 9th level.  
-- Never-ending XP system for levels 21–40.  
+- Never-ending XP system for levels 21–40.
 
 ---
 
-# Nature of Magic Option  
+# 12. Nature of Magic Option
 Magic is rare and misunderstood:  
 - Only 1% of the population belongs to adventuring classes.  
 - 90% of those are non-spellcasters.  
 
 ---
 
-# Possible for Multiple DMs Option  
-Allow multiple DMs to run different story arcs or seasons, each focusing on a different antagonist or theme.  
-```
+# 13. Possible for Multiple DMs Option
+Allow multiple DMs to run different story arcs or seasons, each focusing on a different antagonist or theme.
