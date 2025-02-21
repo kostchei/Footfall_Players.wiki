@@ -1,7 +1,9 @@
-# DnD Equipment Cards
+## Equipment Cards
 
-Below is a link to the HTML file containing the equipment cards.
+**Rendered** (via GitHub Pages):
+[View DnD Equipment Cards](https://kostchei.github.io/Footfall_Players/dnd-equipment-cards.html)
 
-- [dnd-equipment-cards.html](dnd-equipment-cards.html)
+**Code / Download** (Wiki copy):
+[View/Download the HTML File](dnd-equipment-cards.html)
 
-Click to open it in your browser or right-click > "Save link as..." to download. 
+> Note: The Wiki link may show the file’s raw source. Use “Save link as…” to download if needed.
