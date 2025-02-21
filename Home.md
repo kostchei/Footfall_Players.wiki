@@ -25,3 +25,8 @@
 ## [UtilityTooling](https://github.com/kostchei/Footfall_Players/wiki/UtilityTooling)
 
 ***
+
+## [DnD Equipment Cards](https://github.com/kostchei/Footfall_Players/wiki/DnD-Equipment-Cards)
+
+***
+
