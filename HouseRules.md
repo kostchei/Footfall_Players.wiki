@@ -134,6 +134,24 @@ Renown quantifies your character’s reputation in society or within an organiza
 <a name="traits--virtue-vice-passion-option"></a>
 Introduce *Pendragon*-style traits for your character.  
 
+## List of Pendragon Traits
+
+| Virtue | Vice |
+| ----- | ----- |
+| Chaste | Lustful |
+| Energetic | Lazy |
+| Forgiving | Vengeful |
+| Generous | Selfish |
+| Honest | Deceitful |
+| Just | Arbitrary |
+| Merciful | Cruel |
+| Modest | Proud |
+| Pious | Worldly |
+| Prudent | Reckless |
+| Temperate | Indulgent |
+| Trusting | Suspicious |
+| Valorous | Cowardly |
+
 **Divine Spellcasters:**  
 - Must have at least one divine trait aligning with their god/ethos.  
 - Can have up to five traits (grants passive divine bonuses).  
